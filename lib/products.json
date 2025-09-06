@@ -1,0 +1,35 @@
+[
+  {
+    "id": "lap-001",
+    "title": "Ultrabook 14”",
+    "price": 28990,
+    "oldPrice": 31990,
+    "rating": 4.6,
+    "category": "Laptop",
+    "image": "/images/laptop.jpg"
+  },
+  {
+    "id": "phn-002",
+    "title": "Akıllı Telefon Pro",
+    "price": 18990,
+    "rating": 4.7,
+    "category": "Telefon",
+    "image": "/images/phone.jpg"
+  },
+  {
+    "id": "wh-003",
+    "title": "Kablosuz Kulaküstü",
+    "price": 3499,
+    "rating": 4.4,
+    "category": "Ses",
+    "image": "/images/headphones.jpg"
+  },
+  {
+    "id": "wtc-004",
+    "title": "Akıllı Saat S",
+    "price": 2299,
+    "rating": 4.2,
+    "category": "Giyilebilir",
+    "image": "/images/watch.jpg"
+  }
+]

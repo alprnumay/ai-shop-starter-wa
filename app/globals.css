@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 250 14% 9%;
+  --card: 240 10% 12%;
+  --muted: 240 6% 20%;
+  --text: 0 0% 100%;
+  --accent: 217 91% 60%;
+}
+html, body { height: 100%; }
+body { @apply bg-[hsl(var(--bg))] text-[hsl(var(--text))]; }
+.btn { @apply px-4 py-2 rounded-2xl font-medium bg-[hsl(var(--accent))] text-white hover:opacity-90 transition; }
+.card { @apply bg-[hsl(var(--card))] rounded-2xl shadow-lg border border-white/5; }
+.input { @apply w-full rounded-xl bg-[hsl(var(--muted))] border border-white/10 px-3 py-2 outline-none; }
+.badge { @apply text-xs px-2 py-1 rounded-full bg-white/10; }
